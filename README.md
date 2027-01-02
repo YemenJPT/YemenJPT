@@ -26,11 +26,11 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 **[12 models & adapters](https://huggingface.co/Yemen-JPT/models) · [6 datasets](https://huggingface.co/Yemen-JPT/datasets) · [1,651 agent skills](https://github.com/YemenJPT/YemenJPT-AI-Skills)**
 
 <!-- hf-stats-summary:start -->
-**Hugging Face · 12 releases:** 1,829 downloads (30d) · 4,210 total downloads
+**Hugging Face · 12 releases:** 1,830 downloads (30d) · 4,212 total downloads
 <!-- hf-stats-summary:end -->
 
 <!-- hf-stats-date:start -->
-<sub>Statistics updated: 2027-01-01 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/YemenJPT/YemenJPT/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
+<sub>Statistics updated: 2027-01-02 (UTC) · آخر تحديث للأرقام · <a href="https://github.com/YemenJPT/YemenJPT/actions/workflows/update-yemenjpt-model-stats.yml">Daily GitHub Actions refresh</a></sub>
 <!-- hf-stats-date:end -->
 
 ### Model families · عائلات النماذج
@@ -112,7 +112,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-investigator">tomvaillant/qwen3.5-9b-investigator</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Investigator-Light-v1:start -->
-<p><strong>Downloads (30d): 145 · Total: 377</strong></p>
+<p><strong>Downloads (30d): 146 · Total: 378</strong></p>
 <!-- hf-stats:Investigator-Light-v1:end -->
 </td>
 </tr>
@@ -188,7 +188,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-9b-editor-flash">tomvaillant/qwen3.5-9b-editor-flash</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Editor-Quick-v1:start -->
-<p><strong>Downloads (30d): 505 · Total: 759</strong></p>
+<p><strong>Downloads (30d): 506 · Total: 760</strong></p>
 <!-- hf-stats:Editor-Quick-v1:end -->
 </td>
 <td width="50%" valign="top">
@@ -232,7 +232,7 @@ Developed through collaboration between [RaidanPro](https://raidan.pro) and [Pre
 <p><sub>Declared base: <a href="https://huggingface.co/tomvaillant/qwen3.5-microservice">tomvaillant/qwen3.5-microservice</a></sub></p>
 <p><sub>License: apache-2.0 · Languages: ar / en</sub></p>
 <!-- hf-stats:Micro:start -->
-<p><strong>Downloads (30d): 14 · Total: 226</strong></p>
+<p><strong>Downloads (30d): 13 · Total: 226</strong></p>
 <!-- hf-stats:Micro:end -->
 </td>
 </tr>
